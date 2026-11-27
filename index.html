@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lorekeeper Privacy Notice</title>
+</head>
+<body>
+<main>
+<h1>Lorekeeper Privacy Notice</h1>
+<p>This notice applies to the private Lorekeeper Discord trial. It takes effect when published. Contact <a href="mailto:lorekeeper.loreweave@gmail.com">lorekeeper.loreweave@gmail.com</a> for questions or requests to correct or delete your data.</p>
+<p>Lorekeeper is an AI assistant. It uses Discord server, channel, thread, and user identifiers to route requests and keep conversations separate. It uses event identifiers to prevent duplicate processing and applies request limits. Discord may deliver events from channels visible to the bot. Lorekeeper discards events outside the approved scope.</p>
+<p>In the test channel, a direct mention sends your question and recent context from that route to a local Ollama model on the operator’s computer. <code>/ask</code> uses separate context and an ephemeral Discord reply. Mention replies are visible to people who can view the channel. Discord handles both kinds of replies under its own privacy policy. The trial uses Ollama with cloud features disabled. Lorekeeper does not use Discord messages to train models.</p>
+<p>Lorekeeper retains up to two exchanges per conversation in memory. Context expires after 10 minutes of inactivity and is cleared when the bot stops. <code>/forget</code> clears your mention and <code>/ask</code> context in the current channel or thread. Requests already sent may finish, and Discord messages already posted remain in Discord. Short-lived rate-limit and duplicate-prevention records expire separately. The bot does not write conversation transcripts to disk. Please use synthetic test prompts and keep credentials and sensitive information out of messages.</p>
+</main>
+</body>
+</html>
